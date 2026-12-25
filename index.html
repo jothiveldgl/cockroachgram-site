@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="CockroachGram, a social app for adults to share photos, videos and vibes. Community Guidelines and safety contact."
+    />
+    <link rel="icon" href="data:," />
+    <title>CockroachGram</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --text: #16141f;
+        --muted: #55526a;
+        --bg: #f7f7fa;
+        --accent: #6d3fe0;
+        --line: #dcd9e6;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --text: #f1eff8;
+          --muted: #b7b3c9;
+          --bg: #121019;
+          --accent: #b49cff;
+          --line: #2e2a3d;
+        }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          1.0625rem/1.6 system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+      }
+      .wrap {
+        max-width: 42rem;
+        margin: 0 auto;
+        padding: 0 1.25rem;
+      }
+      header {
+        padding-top: 1.25rem;
+      }
+      main {
+        padding: 1.5rem 0 2.5rem;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9375rem;
+        padding: 1.25rem 0 3rem;
+      }
+      h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin: 0 0 1rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+        margin: 2rem 0 0.5rem;
+      }
+      p,
+      ul {
+        margin: 0 0 1rem;
+      }
+      li {
+        margin-bottom: 0.5rem;
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 0.15em;
+      }
+      a:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+        border-radius: 2px;
+      }
+      .home {
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .muted {
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <main>
+        <h1>CockroachGram</h1>
+        <p>A social app for adults (18+) to share photos, videos and vibes.</p>
+
+        <h2>Community Guidelines</h2>
+        <p>
+          What is and isn't okay on CockroachGram, and what happens when
+          something goes wrong:
+          <a href="community-guidelines/">read the Community Guidelines</a>.
+        </p>
+
+        <h2>Safety contact</h2>
+        <p>
+          To report a post or a profile, use Report in the app. For a safety
+          concern you can't report in the app, email
+          <a href="mailto:safety@cockroachgram.com">safety@cockroachgram.com</a
+          >. Never send passwords, codes or intimate images: we never ask for
+          them.
+        </p>
+        <p>
+          If someone is in immediate danger, contact local emergency services
+          (in India, call 112).
+        </p>
+      </main>
+      <footer>CockroachGram</footer>
+    </div>
+  </body>
+</html>
